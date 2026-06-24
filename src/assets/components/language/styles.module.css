@@ -1,0 +1,27 @@
+.languageContainer{
+    width: 450px;
+    height: 250px;
+    margin: 20px  auto;
+    background-color:rgb(240, 209, 226);
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.message{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.languageBtn{
+    margin-top: 25px;
+    position: relative;
+    left: 150px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+
+   
+}
